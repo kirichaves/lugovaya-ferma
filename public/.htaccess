@@ -1,0 +1,9 @@
+Options -Indexes
+DirectoryIndex index.php
+ErrorDocument 404 /index.php?page=404
+<FilesMatch "^(?!index\.php$).*\.(php|json|lock|env|ini|log|bak)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
